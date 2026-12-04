@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.5.6 (2026-12-04)
+
+## What's Changed
+* chore(deps): update module github.com/ulikunitz/xz to v0.5.18 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/225
+* fix(deps): update golang:1.27.4 docker digest to 6c84d96 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/226
+* fix(deps): update go dependencies by @renovate[bot] in https://github.com/bluesky-social/roast/pull/228
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.5...v1.5.6
+
 ## 1.5.5 (2026-12-01)
 
 ## What's Changed
