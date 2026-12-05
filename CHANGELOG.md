@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.5.8 (2026-12-05)
+
+## What's Changed
+* fix(deps): update go dependencies by @renovate[bot] in https://github.com/bluesky-social/roast/pull/231
+* chore(deps): update module github.com/huandu/xstrings to v1.6.7 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/233
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.7...v1.5.8
+
 ## 1.5.7 (2026-12-04)
 
 ## What's Changed
