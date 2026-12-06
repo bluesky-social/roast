@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.5.8 (2026-12-06)
+
+## What's Changed
+* fix(deps): update go dependencies by @renovate[bot] in https://github.com/bluesky-social/roast/pull/231
+* chore(deps): update module github.com/huandu/xstrings to v1.6.7 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/233
+* fix(deps): update go dependencies by @renovate[bot] in https://github.com/bluesky-social/roast/pull/235
+* chore(deps): update module github.com/spf13/afero to v1.16.1 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/234
+* chore(deps): update module github.com/pierrec/lz4/v4 to v4.1.35 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/236
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.7...v1.5.8
+
 ## 1.5.7 (2026-12-04)
 
 ## What's Changed
