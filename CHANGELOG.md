@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.5.9 (2026-12-08)
+
+## What's Changed
+* chore(deps): update module github.com/minio/minlz to v1.3.2 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/240
+* chore(deps): update ci go tools by @renovate[bot] in https://github.com/bluesky-social/roast/pull/242
+* fix(deps): update go dependencies by @renovate[bot] in https://github.com/bluesky-social/roast/pull/241
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.8...v1.5.9
+
 ## 1.5.8 (2026-12-07)
 
 ## What's Changed
