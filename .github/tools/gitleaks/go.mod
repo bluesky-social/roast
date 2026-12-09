@@ -1,6 +1,6 @@
 module github.com/bluesky-social/roast/tools/gitleaks
 
-go 1.27.4
+go 1.27.5
 
 tool github.com/zricethezav/gitleaks/v8
 
