@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.5.11 (2026-12-09)
+
+## What's Changed
+* fix(deps): update go toolchain to v1.27.5 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/244
+* chore(deps): update dependency goreleaser/goreleaser to v2.20.5 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/248
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.10...v1.5.11
+
 ## 1.5.10 (2026-12-08)
 
 ## What's Changed
