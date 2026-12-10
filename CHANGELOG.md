@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.5.12 (2026-12-10)
+
+## What's Changed
+* chore(deps): update module golang.org/x/sys to v0.51.0 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/249
+* fix(deps): update go dependencies by @renovate[bot] in https://github.com/bluesky-social/roast/pull/250
+* fix(deps): update module github.com/coder/websocket to v1.8.16 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/252
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.11...v1.5.12
+
 ## 1.5.11 (2026-12-09)
 
 ## What's Changed
