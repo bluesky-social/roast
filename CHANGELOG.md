@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.5.13 (2026-12-11)
+
+## What's Changed
+* fix(deps): update module golang.org/x/net to v0.64.0 [security] by @renovate[bot] in https://github.com/bluesky-social/roast/pull/253
+* fix(deps): update go dependencies by @renovate[bot] in https://github.com/bluesky-social/roast/pull/254
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.12...v1.5.13
+
 ## 1.5.12 (2026-12-10)
 
 ## What's Changed
