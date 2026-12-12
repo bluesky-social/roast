@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.5.14 (2026-12-12)
+
+## What's Changed
+* chore(deps): update module github.com/huandu/xstrings to v1.6.8 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/256
+* fix(deps): update go dependencies by @renovate[bot] in https://github.com/bluesky-social/roast/pull/257
+* chore(deps): update module github.com/mattn/go-runewidth to v0.0.32 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/259
+* fix(deps): update module google.golang.org/grpc to v1.85.1 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/260
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.13...v1.5.14
+
 ## 1.5.13 (2026-12-11)
 
 ## What's Changed
