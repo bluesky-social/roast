@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.5.14 (2026-12-14)
+
+## What's Changed
+* chore(deps): update module github.com/huandu/xstrings to v1.6.8 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/256
+* fix(deps): update go dependencies by @renovate[bot] in https://github.com/bluesky-social/roast/pull/257
+* chore(deps): update module github.com/mattn/go-runewidth to v0.0.32 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/259
+* fix(deps): update module google.golang.org/grpc to v1.85.1 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/260
+* chore(deps): update ci go tools by @renovate[bot] in https://github.com/bluesky-social/roast/pull/262
+* fix(deps): update go dependencies by @renovate[bot] in https://github.com/bluesky-social/roast/pull/261
+* chore(deps): update dependency goreleaser/goreleaser to v2.20.6 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/263
+* fix(deps): update module github.com/kaptinlin/jsonschema to v0.9.14 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/264
+* chore(deps): update module golang.org/x/vuln to v1.11.0 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/265
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.13...v1.5.14
+
 ## 1.5.13 (2026-12-11)
 
 ## What's Changed
