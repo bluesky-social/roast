@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.15 (2026-12-14)
+
+## What's Changed
+* fix(deps): update golang:1.27.5 docker digest to 69a6673 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/267
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.14...v1.5.15
+
 ## 1.5.14 (2026-12-14)
 
 ## What's Changed
