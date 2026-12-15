@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.5.16 (2026-12-15)
+
+## What's Changed
+* chore(deps): update ci go tools by @renovate[bot] in https://github.com/bluesky-social/roast/pull/268
+* fix(deps): update go dependencies by @renovate[bot] in https://github.com/bluesky-social/roast/pull/266
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.15...v1.5.16
+
 ## 1.5.15 (2026-12-14)
 
 ## What's Changed
