@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.17 (2026-12-17)
+
+## What's Changed
+* fix(deps): update module github.com/buger/jsonparser to v1.7.0 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/271
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.16...v1.5.17
+
 ## 1.5.16 (2026-12-15)
 
 ## What's Changed
