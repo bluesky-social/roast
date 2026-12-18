@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.5.18 (2026-12-18)
+
+## What's Changed
+* chore(deps): update ci go tools by @renovate[bot] in https://github.com/bluesky-social/roast/pull/273
+* chore(deps): update module github.com/zeebo/xxh3 to v1.2.1 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/275
+* fix(deps): update go dependencies by @renovate[bot] in https://github.com/bluesky-social/roast/pull/274
+* chore(deps): update ci go tools by @renovate[bot] in https://github.com/bluesky-social/roast/pull/277
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.17...v1.5.18
+
 ## 1.5.17 (2026-12-17)
 
 ## What's Changed
