@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.5.19 (2026-12-19)
+
+## What's Changed
+* chore(deps): update module golang.org/x/crypto to v0.62.0 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/279
+* fix(deps): update go dependencies by @renovate[bot] in https://github.com/bluesky-social/roast/pull/278
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.18...v1.5.19
+
 ## 1.5.18 (2026-12-18)
 
 ## What's Changed
