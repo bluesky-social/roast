@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.20 (2026-12-21)
+
+## What's Changed
+* fix(deps): update module github.com/coder/websocket to v1.8.17 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/283
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.19...v1.5.20
+
 ## 1.5.19 (2026-12-21)
 
 ## What's Changed
