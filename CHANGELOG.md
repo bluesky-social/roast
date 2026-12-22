@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.21 (2026-12-22)
+
+## What's Changed
+* fix(deps): update module charm.land/fantasy to v0.48.6 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/286
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.20...v1.5.21
+
 ## 1.5.20 (2026-12-21)
 
 ## What's Changed
