@@ -3,7 +3,7 @@ module github.com/bluesky-social/roast
 go 1.27.5
 
 require (
-	charm.land/fantasy v0.48.5
+	charm.land/fantasy v0.48.6
 	github.com/charmbracelet/openai-go v0.0.0-20260921175203-216db9e71b83
 	github.com/invopop/jsonschema v0.14.0
 	github.com/klauspost/compress v1.21.0
