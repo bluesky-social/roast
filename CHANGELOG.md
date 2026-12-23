@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.5.23 (2026-12-23)
+
+## What's Changed
+* chore(deps): update module github.com/pierrec/lz4/v4 to v4.2.0 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/290
+* chore(deps): update module github.com/go-viper/mapstructure/v2 to v2.6.0 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/291
+* fix(deps): update module github.com/go-viper/mapstructure/v2 to v2.6.0 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/292
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.22...v1.5.23
+
 ## 1.5.22 (2026-12-22)
 
 ## What's Changed
