@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.5.24 (2026-12-25)
+
+## What's Changed
+* chore(deps): update module github.com/spf13/cast to v1.11.0 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/294
+* fix(deps): update go dependencies by @renovate[bot] in https://github.com/bluesky-social/roast/pull/295
+* chore(deps): update ci go tools by @renovate[bot] in https://github.com/bluesky-social/roast/pull/298
+* fix(deps): update module github.com/tidwall/match to v1.2.2 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/297
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.23...v1.5.24
+
 ## 1.5.23 (2026-12-23)
 
 ## What's Changed
