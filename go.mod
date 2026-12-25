@@ -32,7 +32,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/sso v1.41.2 // indirect
 	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.2 // indirect
 	github.com/aws/aws-sdk-go-v2/service/sts v1.57.2 // indirect
-	github.com/aws/smithy-go v1.31.2 // indirect
+	github.com/aws/smithy-go v1.32.0 // indirect
 	github.com/bahlo/generic-list-go v0.2.0 // indirect
 	github.com/buger/jsonparser v1.7.0 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
@@ -62,9 +62,9 @@ require (
 	github.com/rs/xid v1.6.0 // indirect
 	github.com/spf13/pflag v1.1.0 // indirect
 	github.com/standard-webhooks/standard-webhooks/libraries v1.4.2 // indirect
-	github.com/tidwall/gjson v1.21.3 // indirect
+	github.com/tidwall/gjson v1.22.0 // indirect
 	github.com/tidwall/match v1.2.0 // indirect
-	github.com/tidwall/pretty v1.3.1 // indirect
+	github.com/tidwall/pretty v1.3.2 // indirect
 	github.com/tidwall/sjson v1.2.12 // indirect
 	github.com/tinylib/msgp v1.6.5 // indirect
 	github.com/yosida95/uritemplate/v3 v3.0.2 // indirect
