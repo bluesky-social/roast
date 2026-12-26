@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.5.25 (2026-12-26)
+
+## What's Changed
+* chore(deps): update ci go tools by @renovate[bot] in https://github.com/bluesky-social/roast/pull/299
+* chore(deps): update dependency goreleaser/goreleaser to v2.20.7 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/301
+* fix(deps): update go dependencies by @renovate[bot] in https://github.com/bluesky-social/roast/pull/300
+* fix(deps): update module github.com/aws/smithy-go to v1.32.1 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/303
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.24...v1.5.25
+
 ## 1.5.24 (2026-12-25)
 
 ## What's Changed
