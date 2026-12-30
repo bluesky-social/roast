@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.5.27 (2026-12-30)
+
+## What's Changed
+* chore(deps): update module github.com/huandu/xstrings to v1.7.0 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/307
+* chore(deps): update ci go tools by @renovate[bot] in https://github.com/bluesky-social/roast/pull/308
+* fix(deps): update module github.com/buger/jsonparser to v1.8.0 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/309
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.26...v1.5.27
+
 ## 1.5.26 (2026-12-29)
 
 ## What's Changed
