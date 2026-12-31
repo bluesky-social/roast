@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.5.28 (2026-12-31)
+
+## What's Changed
+* fix(deps): update module github.com/tidwall/sjson to v1.2.13 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/311
+* fix(deps): update module github.com/aws/smithy-go to v1.33.0 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/313
+* chore(deps): update module github.com/huandu/xstrings to v1.7.2 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/314
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.27...v1.5.28
+
 ## 1.5.27 (2026-12-30)
 
 ## What's Changed
