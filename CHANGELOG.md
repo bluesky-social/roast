@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.5.29 (2027-01-01)
+
+## What's Changed
+* chore(deps): update module github.com/charmbracelet/x/ansi to v0.12.3 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/315
+* chore(deps): update ci go tools by @renovate[bot] in https://github.com/bluesky-social/roast/pull/317
+* chore(deps): update module github.com/charmbracelet/x/ansi to v0.12.4 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/318
+* chore(deps): update module github.com/huandu/xstrings to v1.8.1 by @renovate[bot] in https://github.com/bluesky-social/roast/pull/319
+* fix(deps): update go dependencies by @renovate[bot] in https://github.com/bluesky-social/roast/pull/316
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.28...v1.5.29
+
 ## 1.5.28 (2026-12-31)
 
 ## What's Changed
