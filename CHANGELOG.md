@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.30 (2027-01-02)
+
+## What's Changed
+* fix(deps): update go dependencies by @renovate[bot] in https://github.com/bluesky-social/roast/pull/321
+
+
+**Full Changelog**: https://github.com/bluesky-social/roast/compare/v1.5.29...v1.5.30
+
 ## 1.5.29 (2027-01-01)
 
 ## What's Changed
